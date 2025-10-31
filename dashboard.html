@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Disaster Management Dashboard</title>
+  <link rel="stylesheet" href="dashboard.css" />
+</head>
+<body>
+  <div class="dashboard-container">
+    <!-- Sidebar -->
+    <div class="sidebar">
+      <h2>⚡ DisasterApp</h2>
+      <ul>
+        <li><a href="#" data-target="home" class="active">Home</a></li>
+        <li><a href="#" data-target="alerts">Alerts</a></li>
+        <li><a href="#" data-target="map">Map</a></li>
+        <li><a href="#" data-target="reports">Reports</a></li>
+        <li><a href="index.html" id="logout">Logout</a></li>
+      </ul>
+    </div>
+
+    <!-- Main content -->
+    <div class="main-content">
+      <!-- Home Section -->
+      <section id="home" class="content-section">
+        <h1>Welcome to the Disaster Management Dashboard</h1>
+        <p>Monitor disasters, manage alerts, and track rescue operations in real-time.</p>
+      </section>
+
+      <!-- Alerts Section -->
+      <section id="alerts" class="content-section hidden">
+        <h2>Active Alerts</h2>
+        <div class="alert-list">
+          <div class="alert-item red">
+            <h3>Flood Warning</h3>
+            <p>Chennai Coastal Area</p>
+          </div>
+          <div class="alert-item orange">
+            <h3>Forest Fire</h3>
+            <p>Nilgiris District</p>
+          </div>
+        </div>
+      </section>
+
+      <!-- Map Section -->
+      <section id="map" class="content-section hidden">
+        <h2>Disaster Map</h2>
+        <div id="map-container"></div>
+      </section>
+
+      <!-- Reports Section -->
+      <section id="reports" class="content-section hidden">
+        <h2>Reports & Updates</h2>
+        <p>Latest verified news and updates from ground-level operations will appear here.</p>
+      </section>
+    </div>
+  </div>
+
+  <script src="dashboard.js"></script>
+</body>
+</html>
